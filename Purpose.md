@@ -1,1 +1,5 @@
-fd
+This python program is being designed based on the desires of a client running the website www.agentorangegmo.com. Client wants all linked sources on her webpage to be saved as PDFs, in case any linked articles are taken offline. Client has ~180 linked sourced, and I am too lazy to save them all one by one, so decided to try writing my first Python program instead, so it could do it for me.
+
+This program will take sites given to it, find all links referenced on those sites, and convert each link to a PDF to be stored locally. Some pages return errors (are either offline or are not URI friendly for the PDF converter). These pages will be printed to the screen and will include the error number.
+
+Upon running this from Windows cmd, I suggest: python ./linksToPDFs > messages.txt (so that printed errors and other information will be put in a text file)
